@@ -13,7 +13,7 @@ class Solution {
 
 
 ### 문자열 반복
-* repeat 함수 사용
+* repeat 메소드 사용
 > 사용법 : repeat(반복 수)
 ```
 class Solution {
