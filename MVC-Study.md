@@ -33,7 +33,7 @@ ex) @RequestMapping("/api/post") 인 경우 baseURL/api/post를 호출할 때 �
 
 Controller가 요청을 받으면 적절한 Service와 연결해주고, 전달 받은 Service는 DB에 접근하는 DAO(or Mapper)를 이용하여 비즈니스 로직 수행함
  
-Service는 interface와 구현 클래스 2개의 파일을 구현해야 함
+Service는 interface와 구현 클래스 2개의 파일을 구현해야 함 (ex) service, serviceImpl)
 
 @Service : 이 클래스가 Service 클래스임을 명시
 
