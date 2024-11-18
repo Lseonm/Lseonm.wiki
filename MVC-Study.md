@@ -6,7 +6,7 @@
 
 
 ### 데이터 형식
-* DTO (or VO)
+* DTO (or VO, or Bean)
 
 각 layer에서 데이터를 주고 받을 때 사용하는 객체
 
