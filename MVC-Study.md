@@ -38,7 +38,7 @@ Service는 interface와 구현 클래스 2개의 파일을 구현해야 함 (ex)
 @Service : 이 클래스가 Service 클래스임을 명시
 
 
-* DAO (or Mapper)
+* DAO, Data Access Object (or Mapper)
 
 비즈니스 로직 실행에 필요한 DB 쿼리를 호출하는 파트
 
